@@ -79,7 +79,7 @@ hr {
 }
 
 .preparation-time > ul {
-    padding-inline-start: 1.25rem;
+    padding-inline-start: clamp(1rem, 2.5vw, 1.25rem);
 }
 
 .preparation-time > ul > li::marker {
@@ -92,7 +92,7 @@ hr {
     display: inline-flex;
     justify-self: start;
     flex-direction: column;
-    gap: 1rem;
+    gap: clamp(1rem, 2.5vw, 1.25rem);
 }
 
 .ingredients > h2,
@@ -104,7 +104,7 @@ hr {
 
 .ingredients ul,
 .instructions ol {
-    padding-inline-start: 1.25rem;
+    padding-inline-start: clamp(1rem, 2.5vw, 1.25rem);
 }
 
 .ingredients > ul > li::marker,
@@ -116,8 +116,8 @@ hr {
 .preparation-time > ul > li,
 .ingredients > ul > li,
 .instructions > ol > li {
-    padding-inline-start: 1.25rem;
-    padding-block-start: 0.25rem;
+    padding-inline-start: clamp(1rem, 2.5vw, 1.25rem);
+    padding-block-start: clamp(0.25rem, 0.5vw, 0.25rem);
     color: var(--color-stone-600);
 }
 
@@ -132,7 +132,7 @@ hr {
 }
 
 .nutrition > table tbody tr td {
-    padding: 0.75rem 2.625rem;
+    padding: clamp(0.75rem, 1.5vw, 2rem) clamp(0.75rem, 1.5vw, 2rem);
     text-align: left;
 }
 

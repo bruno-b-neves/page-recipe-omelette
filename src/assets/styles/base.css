@@ -73,7 +73,7 @@ hr {
 }
 
 .preparation-time > h2 {
-    font-size: 1.25rem;
+    font-size: clamp(1.125rem, 2.5vw, 1.25rem);
     font-weight: 400;
     color: var(--color-rose-800);
 }
@@ -98,7 +98,7 @@ hr {
 .ingredients > h2,
 .instructions > h2,
 .nutrition > h2 {
-    font-size: 1.75rem;
+    font-size: clamp(1.375rem, 3.5vw, 1.75rem);
     color: var(--color-brown-800);
 }
 

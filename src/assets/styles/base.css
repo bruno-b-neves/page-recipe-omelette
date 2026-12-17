@@ -50,7 +50,7 @@ hr {
     display: inline-flex;
     justify-self: start;
     flex-direction: column;
-    gap: 32px;
+    gap: 2rem;
     padding: 1.5rem;
 }
 
@@ -67,7 +67,7 @@ hr {
     background-color: var(--color-rose-50);
     color: var(--color-rose-800);
     font-size: 1rem;
-    gap: 16px;
+    gap: 1rem;
     border-radius: 12px;
 }
 
@@ -98,7 +98,7 @@ hr {
     display: inline-flex;
     justify-self: start;
     flex-direction: column;
-    gap: 16px;
+    gap: 1rem;
 }
 
 .ingredients > h2,
@@ -161,8 +161,8 @@ hr {
         display: inline-flex;
         justify-self: center;
         align-items: center;
-        gap: 0px;
-        padding: 0px;
+        gap: 0rem;
+        padding: 0rem;
     }
 }
 
@@ -171,15 +171,15 @@ hr {
         display: grid;
         justify-content: center;
         align-content: center;
-        gap: 32px;
-        padding: 64px;
+        gap: 2rem;
+        padding: 4rem;
     }
     .container {
         min-height: calc(100vh - 64px);
         display: grid;
         justify-content: center;
         align-content: center;
-        gap: 64px;
+        gap: 4rem;
         margin: 0 auto;
     }
 
@@ -191,15 +191,15 @@ hr {
         display: flex;
         flex-direction: column;
         justify-content: center;
-        padding: 32px;
-        gap: 16px;
+        padding: 2rem;
+        gap: 1rem;
     }
 
     .card-body {
         display: inline-flex;
         justify-self: start;
         flex-direction: column;
-        gap: 16px;
+        gap: 1ren;
     }
 
     .img-recipe {

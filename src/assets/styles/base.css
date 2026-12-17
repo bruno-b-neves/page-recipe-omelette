@@ -25,7 +25,7 @@ h1, h2 {
 
 hr {
     border: none;
-    border-top: 1px solid var(--color-stone-150);
+    border-top: 0.0625rem solid var(--color-stone-150);
     margin: 0.75rem 0;
 }
 
@@ -43,7 +43,7 @@ hr {
     max-width: 23.4375rem;
     height: 10.7175rem;
     object-fit: cover;
-    border-radius: 6px;
+    border-radius: 0.375rem;
 }
 
 .card-body {
@@ -68,7 +68,7 @@ hr {
     color: var(--color-rose-800);
     font-size: 1rem;
     gap: 1rem;
-    border-radius: 12px;
+    border-radius: 0.75rem;
 }
 
 .preparation-time > h2 {
@@ -78,7 +78,7 @@ hr {
 }
 
 .preparation-time > ul {
-    padding-inline-start: 20px;
+    padding-inline-start: 1.25rem;
 }
 
 .preparation-time > ul > li::marker {
@@ -103,7 +103,7 @@ hr {
 
 .ingredients ul,
 .instructions ol {
-    padding-inline-start: 20px;
+    padding-inline-start: 1.25rem;
 }
 
 .ingredients > ul > li::marker,
@@ -131,7 +131,7 @@ hr {
 }
 
 .nutrition > table tbody tr td {
-    padding: 12px 42px;
+    padding: 0.75rem 2.625rem;
     text-align: left;
 }
 
@@ -146,7 +146,7 @@ hr {
 }
 
 .nutrition > table tbody tr:not(:last-child) {
-    border-bottom: 1px solid var(--color-stone-150);
+    border-bottom: 0.0625rem solid var(--color-stone-150);
 
 }
 
@@ -170,7 +170,7 @@ hr {
         padding: 4rem;
     }
     .container {
-        min-height: calc(100vh - 64px);
+        min-height: calc(100vh - 4rem);
         display: grid;
         justify-content: center;
         align-content: center;
@@ -182,7 +182,7 @@ hr {
         min-height: 100%;
         min-width: 37.5rem;
         max-width: 37.5rem;
-        border-radius: 32px;
+        border-radius: 2rem;
         display: flex;
         flex-direction: column;
         justify-content: center;
@@ -201,6 +201,6 @@ hr {
         min-width: 100%;
         height: auto;
         object-fit: cover;
-        border-radius: 12px;
+        border-radius: 0.75rem;
     }
     }

@@ -87,7 +87,7 @@ hr {
 
 .preparation-time > ul > li {
     list-style-type: disc;
-    padding: 4px 0 4px 20px;
+    padding: 0.25rem 0rem 0.25rem 1.25rem;
     color: var(--color-stone-600);
 
 }

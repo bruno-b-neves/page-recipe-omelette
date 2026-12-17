@@ -17,7 +17,7 @@ body {
     width: 100%;
 }
 
-h1, h2, h3, h4, h4, h5, h6 {
+h1, h2 {
     font-family: var(--font-family-young-serif);
     color: var(--color-stone-900);
     font-weight: 400;
@@ -41,7 +41,7 @@ hr {
 .img-recipe {
     min-width: 100%;
     max-width: 23.4375rem;
-    height: 171.48px;
+    height: 10.7175rem;
     object-fit: cover;
     border-radius: 6px;
 }
@@ -78,7 +78,7 @@ hr {
 }
 
 .preparation-time > ul {
-    padding-left: 20px;
+    padding-inline-start: 20px;
 }
 
 .preparation-time > ul > li::marker {
@@ -110,7 +110,7 @@ hr {
 
 .ingredients ul,
 .instructions ol {
-    padding-left: 20px;
+    padding-inline-start: 20px;
 }
 
 .ingredients > ul > li::marker,
@@ -156,7 +156,7 @@ hr {
 }
 
 
-@media (max-width: 64rem) {
+@media (min-width: 23.4375rem) {
     body {
         display: inline-flex;
         justify-self: center;

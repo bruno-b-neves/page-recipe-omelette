@@ -157,8 +157,6 @@ hr {
         display: inline-flex;
         justify-self: center;
         align-items: center;
-        gap: 0rem;
-        padding: 0rem;
     }
 }
 

@@ -26,7 +26,7 @@ h1, h2 {
 hr {
     border: none;
     border-top: 0.0625rem solid var(--color-stone-150);
-    margin: 0.75rem 0;
+    margin: clamp(0.75rem, 2vw, 1.5rem) 0;
 }
 
 .card {

@@ -13,7 +13,6 @@ body {
     line-height: 1.5;
     color: var(--color-stone-900);
     background-color: var(--color-stone-100);
-    margin: 0;
     width: 100%;
 }
 
@@ -165,15 +164,15 @@ hr {
         display: grid;
         justify-content: center;
         align-content: center;
-        gap: 2rem;
-        padding: 4rem;
+        gap: clamp(2rem, 4vw, 4rem);
+        padding: clamp(2rem, 4vw, 4rem);
     }
     .container {
         min-height: calc(100vh - 4rem);
         display: grid;
         justify-content: center;
         align-content: center;
-        gap: 4rem;
+        gap: clamp(4rem, 8vw, 4rem);
         margin: 0 auto;
     }
 
@@ -186,7 +185,7 @@ hr {
         flex-direction: column;
         justify-content: center;
         padding: 2rem;
-        gap: 1rem;
+        gap: clamp(1rem, 2.5vw, 1.25rem);
     }
 
     .card-body {

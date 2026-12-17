@@ -55,6 +55,7 @@ hr {
 }
 
 .description {
+    font-size: clamp(0.9375rem, 1.5vw, 1rem);
     color: var(--color-stone-600);
 }
 
@@ -66,7 +67,7 @@ hr {
     padding: clamp(1rem, 4vw, 1.5rem);
     background-color: var(--color-rose-50);
     color: var(--color-rose-800);
-    font-size: 1rem;
+    font-size: clamp(0.9375rem, 1.5vw, 1rem);
 
     border-radius: 0.75rem;
 }
@@ -121,7 +122,7 @@ hr {
 }
 
 .nutrition > p {
-    font-size: 1rem;
+    font-size: clamp(0.9375rem, 1.5vw, 1rem);
     color: var(--color-stone-600);
 }
 
